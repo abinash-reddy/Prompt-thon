@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "CraveTelangana",
+  "version": "1.0.0",
+  "description": "Smart food decision assistant for Telangana.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "CraveTelangana"
+  },
+  "icons": {
+    "16": "favicon.svg",
+    "48": "favicon.svg",
+    "128": "favicon.svg"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://*.firebaseio.com/*",
+    "https://*.googleapis.com/*"
+  ]
+}
